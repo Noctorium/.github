@@ -203,7 +203,8 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
 ## Get it
 
 In one line, from PowerShell on Windows or a terminal on macOS or Linux. It asks which of Noctorium, the
-Noctorium CLI, Noctorium Stats, Noctorium Rust and Noctorium Song Find you want, and checks what it downloads
+Noctorium CLI, Noctorium Stats, Noctorium Rust, Noctorium Song Find, Noctorium Electron, Noctorium Tauri and
+Noctorium GTK you want, and checks what it downloads
 against the release's checksums:
 
 ```powershell
@@ -243,13 +244,14 @@ Or nothing at all: [play in the browser](https://music.noctorium.xyz). Every fil
 | Noctorium Lite | `Noctorium-Lite-<version>.apk` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or [Obtainium](#on-android-with-obtainium) |
 | iPhone and iPad | `Noctorium-<version>-ios.ipa` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), installed with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io), which sign it with your own Apple ID |
 | Noctorium Stats | `noctorium-stats-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.zip` or `-macos-x64.zip`, and `Noctorium-Stats-<version>.apk` for Android, from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
-| Noctorium Electron | `noctorium-electron-<version>-windows-x64-setup.exe`, `-linux-x64.AppImage`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest) |
-| Noctorium Tauri | `noctorium-tauri-<version>-windows-x64-setup.exe`, `-linux-x64.deb`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest) |
-| Noctorium GTK | `noctorium-gtk-<version>-linux-x64.tar.gz` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), with mpv and yt-dlp inside |
+| Noctorium Electron | `noctorium-electron-<version>-windows-x64-setup.exe`, `-linux-x64.AppImage`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
+| Noctorium Tauri | `noctorium-tauri-<version>-windows-x64-setup.exe`, `-linux-x64.deb`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
+| Noctorium GTK | `noctorium-gtk-<version>-linux-x64.tar.gz` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers, with mpv and yt-dlp inside |
 | Noctorium Song Find | `noctorium-song-find-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.zip` or `-macos-x64.zip`, and `Noctorium-Song-Find-<version>.apk` for Android, from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
 
 The installers — a window, or `noctorium-installer-cli` in a terminal — are small programs that install
-Noctorium, the Noctorium CLI, Noctorium Stats, Noctorium Rust, Noctorium Song Find, or any of them together. They fetch the right files for your
+Noctorium, the Noctorium CLI, Noctorium Stats, Noctorium Rust, Noctorium Song Find, Noctorium Electron,
+Noctorium Tauri, Noctorium GTK, or any of them together. They fetch the right files for your
 machine, sixteen pieces at a time and all at once, and check them against the published checksums as they
 arrive, before running anything. The desktop
 packages carry everything they need, so nothing has to be installed first. After that, both update
