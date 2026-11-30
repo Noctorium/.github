@@ -132,6 +132,10 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   you listen most, what you played last, and how many days in a row. Or in Telegram:
   [@StatsNoctoriumBot](https://t.me/StatsNoctoriumBot) answers /stats, /top, /recent and /now, opens the same
   page with charts, and shares your top songs in any chat.
+- **Listen together.** Start a room and send its code: everybody hears the same song at the same moment, on any
+  Noctorium or at [listen.noctorium.xyz](https://listen.noctorium.xyz). Everyone can add songs.
+- **People.** Find others by username and follow them; follow each other and you are friends. Your profile is public,
+  or for friends only.
 - **Player mode: the phone as a music player.** On a spare phone, make Noctorium the home screen and the phone
   becomes a music player: the clock and battery, the song playing with big buttons, Search, Library, Queue, Wi-Fi
   and Bluetooth, and nothing else. *Settings → On this phone → Player mode*; hold the clock to leave. Not for the
