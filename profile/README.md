@@ -145,13 +145,14 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   playing, with nothing held up to a speaker. It asks Shazam, AudD, ACRCloud and (on the desktop) AcoustID,
   links the song on Spotify, YouTube Music, Apple Music, Deezer and SoundCloud, and keeps a history of what it
   found on the device only. On the phone, its notifications follow along: a countdown while it listens, the
-  seconds it has been looking, then found or not found.
+  seconds it has been looking, then found or not found. Make it the phone's digital assistant and holding the
+  power button finds the song over whatever is on the screen, while the video under it keeps playing.
 - **In the car and on the TV.** The phone app is Noctorium for **Android Auto** too — Home, your library,
   the queue, radio, search and voice on the car's screen; pick a song in the car and the phone shows it.
   **Android TV and Google TV** have **Noctorium for TV**, on the TV's home screen with pages made for the
   remote, and cars with Google built in (Android Automotive) have **Noctorium for cars**, installed on the car
   itself. Each is its own APK since 0.38.1, with the same library, queue and account.
-- **Noctorium Lite, and Noctorium for iPhone and iPad.** **Noctorium Lite** is Noctorium for Android in about 130 KB,
+- **Noctorium Lite, and Noctorium for iPhone and iPad.** **Noctorium Lite** is Noctorium for Android in under 200 KB,
   against the full app's twenty megabytes, for any phone from Android 5: Home, search on YouTube Music and
   SoundCloud, liked songs, playlists, a queue, autoplay, links and your Noctorium account, with nothing but what
   Android itself has inside.
@@ -178,7 +179,9 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   Night, three pure black crimson ones for OLED screens, and four Glow themes: near-black pages under a
   soft light, Afterglow's in the colour of the cover playing. Or make one of your own. Accent colours,
   including one taken from the artwork. Liquid glass for the buttons, the page behind them or both, and
-  animations throughout that you can switch off. On the phone, the queue is a swipe up from anywhere on the player,
+  animations throughout that you can switch off. The app's own icon is the purple drawing with the
+  headphones, or the classic winged one if you prefer: Settings › App icon, in every Noctorium, changes it on
+  the home screen, the taskbar and the window. On the phone, the queue is a swipe up from anywhere on the player,
   and a song's menu opens as a sheet; the old player and the old menu are a setting away.
   Icons in six sets, from Material's to thin Line strokes, and each service's own logo on the badge that says
   where a song comes from, or its letters if you prefer. Twelve seek bars, from a hairline to a row of
@@ -312,7 +315,7 @@ To hear about each new release as it comes out, follow [Noctorium on Telegram](h
 | [Noctorium-Mobile](https://github.com/Noctorium/Noctorium-Mobile) | Android. Compose, Media3 for audio, NewPipeExtractor for the services, the system WebView for sign-in. Builds three APKs: the phone (with Android Auto), Android TV, and cars with Google built in. |
 | [Noctorium-Android-Auto](https://github.com/Noctorium/Noctorium-Android-Auto) | Noctorium for Android Auto: the car's menu, search and voice, over the phone app's Media3 session. |
 | [Noctorium-Android-TV](https://github.com/Noctorium/Noctorium-Android-TV) | Noctorium for Android TV and Google TV: Compose for TV pages for the remote, over the phone app's state. |
-| [Noctorium-Mobile-Lightweight](https://github.com/Noctorium/Noctorium-Mobile-Lightweight) | Noctorium Lite: Noctorium for Android in about 130 KB, with no library but Kotlin's own — Android's own views, MediaPlayer and media session. |
+| [Noctorium-Mobile-Lightweight](https://github.com/Noctorium/Noctorium-Mobile-Lightweight) | Noctorium Lite: Noctorium for Android in under 200 KB, with no library but Kotlin's own — Android's own views, MediaPlayer and media session. |
 | [Noctorium-Mobile-Ios](https://github.com/Noctorium/Noctorium-Mobile-Ios) | Noctorium for iPhone and iPad, in SwiftUI with AVPlayer, built and tested in CI on a Mac. |
 | [Noctorium-Installer](https://github.com/Noctorium/Noctorium-Installer) | The release pipeline, the releases themselves, the small installers and the one-line install scripts. This is what the in-app updater watches. |
 | [noctorium-account-server](https://github.com/Noctorium/noctorium-account-server) | The optional Noctorium account, at [account.noctorium.xyz](https://account.noctorium.xyz): signing in with an email, Discord or Telegram, two-step verification, and what the account is linked to. |
