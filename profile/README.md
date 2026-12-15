@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="noctorium.png" width="112" alt="Noctorium">
+<img src="noctorium-112.png" width="112" alt="Noctorium">
 
 # Noctorium
 
