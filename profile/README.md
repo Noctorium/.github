@@ -6,9 +6,9 @@
 
 **All your music. One player.**
 
-YouTube Music, SoundCloud, Bandcamp, Spotify, VK Music, Apple Music, Deezer and Tidal in one library: on Windows, macOS, Linux, Android and the iPhone — in the car with Android Auto and on the TV with Android TV — in a terminal, and in any browser.
+YouTube Music, SoundCloud, Bandcamp, Spotify, Apple Music, Deezer and Tidal in one library: on Windows, macOS, Linux, Android and the iPhone, in the car, on the TV, in a terminal, and in any browser.
 
-[Website](https://noctorium.xyz) · [Play in the browser](https://music.noctorium.xyz) · [Your account](https://account.noctorium.xyz) · [Your statistics](https://stats.noctorium.xyz) · [Download](https://github.com/Noctorium/Noctorium-Installer/releases/latest) · [What's new](https://noctorium.xyz/#whats-new) · [Release notes](https://github.com/Noctorium/Noctorium-Installer/tree/main/notes) · [Discord](https://discord.gg/TfePG6mzhM) · [Telegram](https://t.me/noctoriumismusic)
+[Website](https://noctorium.xyz) · [Play in the browser](https://music.noctorium.xyz) · [Your account](https://account.noctorium.xyz) · [Your statistics](https://stats.noctorium.xyz) · [Download](https://github.com/Noctorium/Noctorium-Installer/releases/latest) · [Guides](https://noctorium.xyz/docs) · [What's new](https://noctorium.xyz/#whats-new) · [Release notes](https://github.com/Noctorium/Noctorium-Installer/tree/main/notes) · [Discord](https://discord.gg/TfePG6mzhM) · [Telegram](https://t.me/noctoriumismusic)
 
 [![Latest release](https://img.shields.io/github/v/release/Noctorium/Noctorium-Installer?label=release&color=b47cff)](https://github.com/Noctorium/Noctorium-Installer/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Noctorium/Noctorium-Installer/total?color=b47cff)](https://github.com/Noctorium/Noctorium-Installer/releases)
@@ -40,9 +40,9 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   with a description, on YouTube Music — or delete, from the computer or the phone, all live on the service.
   On YouTube Music you can also reorder your playlists and follow artists, and your plays go into your
   history there, so its own recommendations learn from what you play here. A heart saves to Liked Songs on
-  Spotify, and to My music on VK.
+  Spotify.
 - **Signing in on their page.** Your password goes to the service's own page — Google's, SoundCloud's,
-  Spotify's, VK's, Apple's or Tidal's — and never to a form of ours. Only the session is kept, and it stays on your device.
+  Spotify's, Apple's or Tidal's — and never to a form of ours. Only the session is kept, and it stays on your device.
   The desktop can also be signed in by scanning a QR code with the phone.
 - **Spotify, with or without a sign-in.** Signed in: your playlists and Liked Songs in the library, Spotify
   in search with its albums and artists, your top songs and what you played lately on Home. Spotify serves
@@ -56,10 +56,6 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
 - **Bandcamp, with nothing to sign in to.** Search it, open its albums and artists, and get its
   best-sellers and new releases on Home, in the genres you pick. Give your Bandcamp name and your
   collection and wishlist are in the library. Bandcamp songs are bought there, not downloaded.
-- **VK Music.** Sign in on VK's own page: My music and your VK playlists in the library, VK in search, and
-  its suggestions on Home. VK offers its music to no other app, so Noctorium uses your session the way VK's
-  web player does. VK's terms do not allow that, and VK may freeze an account it takes for automated; many
-  songs do not play outside Russia, and VK songs cannot be downloaded.
 - **Apple Music, Deezer and Tidal.** Search them, open their albums, artists and playlists, paste their
   links, and see your library from them. Deezer needs only your public profile; Apple Music is signed in on
   Apple's own page, reached the way its web player is, which its terms do not allow; Tidal needs a free
@@ -70,7 +66,7 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   account blocked. Use those at your own risk.
 - **Up next, from the same service.** When the queue is about to run out, what comes after it is lined up
   underneath, from the service of the song that ends it: YouTube Music's radio, SoundCloud's related
-  tracks, more from a Bandcamp artist, VK's suggestions, Spotify's own autoplay. Play one, keep one or drop
+  tracks, more from a Bandcamp artist, Spotify's own autoplay. Play one, keep one or drop
   it, or switch autoplay on and off right there in the queue. A song picked on Home or from a search starts
   autoplay from it, rather than queueing everything around it. Clear the queue down to the song playing with
   one button, and Previous takes a song back to its start once it is five seconds in. Close Noctorium and
@@ -82,11 +78,13 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   With your own accounts, `noctorium web` serves the same player from your computer to every browser on
   your network: open the link, or scan its code with a phone, and the music plays out of that device, while
   your sessions never leave the computer.
-- **Electron, Tauri, GTK or WinUI.** **Noctorium Electron**, **Noctorium Tauri**, **Noctorium GTK** and
-  **Noctorium WinUI** are the whole player in a window of their own, nothing cut down, running on the same Kotlin engine
-  as the desktop and the phone. Electron and Tauri are for Windows, macOS and Linux; GTK is a GTK 4 window for Linux
-  that brings its own mpv and yt-dlp; WinUI is a native Windows window with a tray icon, the media keys and Start with
-  Windows.
+- **Another window, if you like.** On the computer, **Settings › Front end** downloads Noctorium drawn another way:
+  **Electron**, **Tauri**, **Rust** or **Slint** on Windows, macOS and Linux, **GTK** on Linux, or **WinUI** on Windows.
+  Noctorium keeps playing; the front end shows it and controls it. Choose one to open with Noctorium every time. They
+  keep themselves up to date.
+- **Over your games.** **Noctorium Overlay** shows what is playing on top of borderless and windowed games. Alt+Shift+O
+  opens the player, queue, search, lyrics and your library over the game, and closes them again. Nothing is put inside
+  the game.
 - **Noctorium Connect.** A tab of its own on the computer and the phone: every device on your network,
   what each is playing, and **Play here** or **Play on** any of them — the music moves at the same second,
   with the whole queue, even between two devices you are not holding. While it plays elsewhere, your own
@@ -95,12 +93,14 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   Noctorium account. A switch at the top of the tab turns it off, and then the device neither looks for your
   others nor can be seen by them.
 - **Lyrics**, synced where a synced version exists, from LRCLIB, Musixmatch, Genius and others. Switch
-  source right on the lyrics, and Noctorium remembers your pick.
+  source right on the lyrics, and Noctorium remembers your pick. For songs in Japanese, Korean, Chinese, Russian, Greek
+  and more, a button shows how each line is said in Latin letters.
+- **In English and Russian.** On computers, phones, Android TV, in the car and on the TV page.
 - **Scrobbling** to Last.fm, Libre.fm and ListenBrainz, and what you are playing shown on Discord. While a
   sign-in waits for you, its link is there to copy into any browser.
 - **Last.fm and ListenBrainz, linked once.** Link them to your [Noctorium account](https://account.noctorium.xyz)
   — on its page, or by connecting them in any Noctorium while signed in — and every Noctorium you sign in to
-  scrobbles there: the desktop, phone, TV, terminal and Noctorium Rust connect them by themselves when you sign
+  scrobbles there: the desktop, phone, TV and terminal connect them by themselves when you sign
   in, and Noctorium Lite, the iPhone and the web player scrobble through your account, by Last.fm's own rule. The
   session and the token are kept encrypted.
 - **A history that stays home.** Every song you listen to, newest first and by day, on your profile on the
@@ -132,10 +132,13 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   you listen most, what you played last, and how many days in a row. Or in Telegram:
   [@StatsNoctoriumBot](https://t.me/StatsNoctoriumBot) answers /stats, /top, /recent and /now, opens the same
   page with charts, and shares your top songs in any chat.
-- **Listen together.** Start a room and send its code: everybody hears the same song at the same moment, on any
-  Noctorium or at [listen.noctorium.xyz](https://listen.noctorium.xyz). Everyone can add songs.
+- **Listen together.** Start a room and send its code or link: everybody hears the same song at the same moment, in
+  Noctorium or at [listen.noctorium.xyz](https://listen.noctorium.xyz). At a party, friends scan a code and add songs
+  from their phone's browser. Everybody needs a free Noctorium account.
 - **People.** Find others by username and follow them; follow each other and you are friends. Your profile is public,
-  or for friends only.
+  or for friends only. On Home, see what your friends are playing, if they choose to show it.
+- **The same everywhere.** Signed in to a Noctorium account, Jump back in on Home follows you between devices, and one
+  switch keeps your settings the same on all of them. Or save your settings to a file, with no account.
 - **Player mode: the phone as a music player.** On a spare phone, make Noctorium the home screen and the phone
   becomes a music player: the clock and battery, the song playing with big buttons, Search, Library, Queue, Wi-Fi
   and Bluetooth, and nothing else. *Settings → On this phone → Player mode*; hold the clock to leave. Not for the
@@ -147,11 +150,14 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   found on the device only. On the phone, its notifications follow along: a countdown while it listens, the
   seconds it has been looking, then found or not found. Make it the phone's digital assistant and holding the
   power button finds the song over whatever is on the screen, while the video under it keeps playing.
-- **In the car and on the TV.** The phone app is Noctorium for **Android Auto** too — Home, your library,
-  the queue, radio, search and voice on the car's screen; pick a song in the car and the phone shows it.
-  **Android TV and Google TV** have **Noctorium for TV**, on the TV's home screen with pages made for the
-  remote, and cars with Google built in (Android Automotive) have **Noctorium for cars**, installed on the car
-  itself. Each is its own APK since 0.38.1, with the same library, queue and account.
+- **In the car.** The phone app is Noctorium for **Android Auto** too: Home, your library, the queue, radio, search and
+  voice on the car's screen. Cars with Google built in (Android Automotive) have **Noctorium for cars**, installed on
+  the car itself.
+- **On the TV.** **Android TV and Google TV** have **Noctorium for TV**, with pages made for the remote
+  ([how to install it](https://noctorium.xyz/docs/tv)). **Samsung TVs** from 2020 on have
+  [an app too](https://noctorium.xyz/docs/samsung-tv), put there from a computer; nobody has tried it on a real one yet.
+  **[Noctorium TV OS](https://noctorium.xyz/docs/tv-os)**, in beta, turns a PC or a Raspberry Pi 4 or 5 into a TV that
+  only plays Noctorium.
 - **Noctorium Lite, and Noctorium for iPhone and iPad.** **Noctorium Lite** is Noctorium for Android in under 200 KB,
   against the full app's twenty megabytes, for any phone from Android 5: Home, search on YouTube Music and
   SoundCloud, liked songs, playlists, a queue, autoplay, links and your Noctorium account, with nothing but what
@@ -161,7 +167,7 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   the App Store, so it is
   installed with AltStore or SideStore.
 - **Downloads.** Save songs for offline listening. On the desktop they are saved as MP3s with their covers.
-  Bandcamp and VK songs stay on their service.
+  Bandcamp songs stay on Bandcamp.
 - **Out of the way when you want it.** On the desktop, keep the music playing in the tray when you close
   the window (the menu bar on a Mac), and start Noctorium with the computer, in its window or straight into the tray. On the phone, it
   keeps playing with the screen locked, even on phones that like to close apps, and a song that will not
@@ -200,7 +206,7 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   with play and pause as one, and like, lyrics, the queue, the sleep timer, Connect and the speed along the
   row as well — on the computer, the phone, in a terminal and in the browser.
 - **From the keyboard.** On the desktop, Ctrl+F brings up a quick search over everything; start it with
-  `!ytm`, `!sc`, `!sp`, `!bc`, `!vk`, `!am`, `!dz` or `!td` to search one service. Every shortcut can be changed, and global ones
+  `!ytm`, `!sc`, `!sp`, `!bc`, `!am`, `!dz` or `!td` to search one service. Every shortcut can be changed, and global ones
   work from any program with Noctorium in the tray. In the terminal, keys of your own.
 - **Windows 98 and XP, for real.** Pick 98 and Noctorium becomes that desktop: grey bevelled buttons,
   navy title bars, scroll bars with arrows, Settings as a Control Panel, and Now playing in windows on the
@@ -212,9 +218,7 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
 ## Get it
 
 In one line, from PowerShell on Windows or a terminal on macOS or Linux. It asks which of Noctorium, the
-Noctorium CLI, Noctorium Stats, Noctorium Rust, Noctorium Song Find, Noctorium Electron, Noctorium Tauri,
-Noctorium GTK and Noctorium WinUI you want, and checks what it downloads
-against the release's checksums:
+Noctorium CLI, Noctorium Stats and Noctorium Song Find you want, and checks what it downloads the release's checksums:
 
 ```powershell
 irm https://noctorium.xyz/install | iex
@@ -247,27 +251,25 @@ Or nothing at all: [play in the browser](https://music.noctorium.xyz). Every fil
 | Fedora, RHEL, openSUSE | The `.rpm` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the same Linux installer |
 | Arch, Manjaro, EndeavourOS | The `.pkg.tar.zst` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the same Linux installer. From a terminal it is `noctorium-desktop`; `noctorium` is the CLI |
 | Any Linux | The `.AppImage`, or the `.flatpak` (which carries its own mpv), from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest) |
-| A terminal, and `noctorium web` | `noctorium-cli-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.tar.gz` or `-macos-x64.tar.gz` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the one line above |
+| A terminal, and `noctorium web` | `noctorium-cli-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-linux-arm64.tar.gz` (a Raspberry Pi and the like), `-macos-arm64.tar.gz` or `-macos-x64.tar.gz` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the one line above |
 | A browser | Nothing to download: [music.noctorium.xyz](https://music.noctorium.xyz) |
 | Android | From the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest): `Noctorium-<version>.apk` for a phone (with Android Auto), `Noctorium-TV-<version>.apk` for Android TV, `Noctorium-Car-<version>.apk` for a car with Google built in. Or [`Noctorium-Installer-android.apk`](https://github.com/Noctorium/Noctorium-Installer/releases/latest/download/Noctorium-Installer-android.apk), which installs any of them, Noctorium Stats or Noctorium Song Find, or [Obtainium](#on-android-with-obtainium) |
+| Samsung TV, 2020 or newer | From [noctorium-tv-samsung](https://github.com/Noctorium/noctorium-tv-samsung/releases/latest), with [this guide](https://noctorium.xyz/docs/samsung-tv) |
+| A PC or Raspberry Pi as a TV | [Noctorium TV OS](https://github.com/Noctorium/noctorium-tv-os/releases/latest), in beta, with [this guide](https://noctorium.xyz/docs/tv-os) |
 | Noctorium Lite | `Noctorium-Lite-<version>.apk` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or [Obtainium](#on-android-with-obtainium) |
 | iPhone and iPad | `Noctorium-<version>-ios.ipa` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), installed with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io), which sign it with your own Apple ID |
 | Noctorium Stats | `noctorium-stats-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.zip` or `-macos-x64.zip`, and `Noctorium-Stats-<version>.apk` for Android, from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
-| Noctorium Electron | `noctorium-electron-<version>-windows-x64-setup.exe`, `-linux-x64.AppImage`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
-| Noctorium Tauri | `noctorium-tauri-<version>-windows-x64-setup.exe`, `-linux-x64.deb`, `-macos-arm64.dmg` or `-macos-x64.dmg` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
-| Noctorium GTK | `noctorium-gtk-<version>-linux-x64.tar.gz` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers, with mpv and yt-dlp inside |
-| Noctorium WinUI | `noctorium-winui-<version>-windows-x64.zip` from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers; or unzip it anywhere and run `noctorium-winui.exe` |
 | Noctorium Song Find | `noctorium-song-find-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.zip` or `-macos-x64.zip`, and `Noctorium-Song-Find-<version>.apk` for Android, from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest), or the installers |
+| Noctorium Account | `noctorium-account-<version>-windows-x64.zip`, `-linux-x64.tar.gz`, `-macos-arm64.zip` or `-macos-x64.zip`, and `Noctorium-Account-<version>.apk` for Android, from the [release](https://github.com/Noctorium/Noctorium-Installer/releases/latest) |
+| Front ends and Noctorium Overlay | Nothing to download here: Noctorium fetches them itself, in **Settings › Front end** and **Settings › Noctorium Overlay** |
 
 The installers — a window, or `noctorium-installer-cli` in a terminal — are small programs that install
-Noctorium, the Noctorium CLI, Noctorium Stats, Noctorium Rust, Noctorium Song Find, Noctorium Electron,
-Noctorium Tauri, Noctorium GTK, Noctorium WinUI, or any of them together. They fetch the right files for your
+Noctorium, the Noctorium CLI, Noctorium Stats, Noctorium Song Find, or any of them together. They fetch the right files for your
 machine, sixteen pieces at a time and all at once, and check them against the published checksums as they
 arrive, before running anything. The desktop
 packages carry everything they need, so nothing has to be installed first. After that, both update
 themselves. On Windows, Noctorium asks once for permission, shows a progress bar with nothing to click
-through, and opens again when it is done. The CLI checks once a day and takes over the new version after
-you quit.
+through, and opens again when it is done. The CLI looks every six hours.
 
 ### On Android, with Obtainium
 
@@ -310,24 +312,34 @@ To hear about each new release as it comes out, follow [Noctorium on Telegram](h
 | --- | --- |
 | [Noctorium-Base](https://github.com/Noctorium/Noctorium-Base) | The shared Kotlin core: library, queue, providers, playlists, settings, scrobbling, lyrics, Connect. Every Noctorium is built on it, so they behave the same rather than nearly the same. Beside it, `jvm`: yt-dlp, mpv and the rest a computer shares. |
 | [Noctorium-Desktop](https://github.com/Noctorium/Noctorium-Desktop) | Windows, macOS and Linux. Compose Desktop, mpv for audio, yt-dlp for the services, an embedded Chromium for sign-in. |
+| [noctorium-frontends](https://github.com/Noctorium/noctorium-frontends) | The front ends, Noctorium in another window: Electron, Tauri, Rust, Slint, GTK and WinUI, and the client they share. [How to build your own](https://noctorium.xyz/docs/build-a-front-end). |
+| [Noctorium-Overlay](https://github.com/Noctorium/Noctorium-Overlay) | Noctorium over borderless and windowed games, in Rust. |
 | [Noctorium-cli](https://github.com/Noctorium/Noctorium-cli) | The terminal player, and `noctorium web`, which serves the web player to the browsers in the house. |
 | [noctorium-web-player](https://github.com/Noctorium/noctorium-web-player) | The web player: the page `noctorium web` serves, and the hosted player at [music.noctorium.xyz](https://music.noctorium.xyz), whose music comes straight from the services to the browser. |
 | [Noctorium-Mobile](https://github.com/Noctorium/Noctorium-Mobile) | Android. Compose, Media3 for audio, NewPipeExtractor for the services, the system WebView for sign-in. Builds three APKs: the phone (with Android Auto), Android TV, and cars with Google built in. |
 | [Noctorium-Android-Auto](https://github.com/Noctorium/Noctorium-Android-Auto) | Noctorium for Android Auto: the car's menu, search and voice, over the phone app's Media3 session. |
 | [Noctorium-Android-TV](https://github.com/Noctorium/Noctorium-Android-TV) | Noctorium for Android TV and Google TV: Compose for TV pages for the remote, over the phone app's state. |
+| [noctorium-tv-samsung](https://github.com/Noctorium/noctorium-tv-samsung) | Noctorium for Samsung TVs from 2020 on: a small app round the web player's TV page. |
+| [noctorium-tv-os](https://github.com/Noctorium/noctorium-tv-os) | Noctorium TV OS: a small system based on Debian that turns a PC or a Raspberry Pi into a Noctorium TV. |
+| [Noctorium-Mp3-Like-Player-Android-Launcher-](https://github.com/Noctorium/Noctorium-Mp3-Like-Player-Android-Launcher-) | Player mode: the phone's home screen as a music player. Part of the phone app. |
 | [Noctorium-Mobile-Lightweight](https://github.com/Noctorium/Noctorium-Mobile-Lightweight) | Noctorium Lite: Noctorium for Android in under 200 KB, with no library but Kotlin's own — Android's own views, MediaPlayer and media session. |
 | [Noctorium-Mobile-Ios](https://github.com/Noctorium/Noctorium-Mobile-Ios) | Noctorium for iPhone and iPad, in SwiftUI with AVPlayer, built and tested in CI on a Mac. |
+| [Noctorium-Engine](https://github.com/Noctorium/Noctorium-Engine) | Noctorium's own way of finding songs and their audio, a choice in the settings. |
+| [noctorium-player](https://github.com/Noctorium/noctorium-player) | Noctorium's own player, a choice beside mpv and Media3, in Rust. |
 | [Noctorium-Installer](https://github.com/Noctorium/Noctorium-Installer) | The release pipeline, the releases themselves, the small installers and the one-line install scripts. This is what the in-app updater watches. |
 | [noctorium-account-server](https://github.com/Noctorium/noctorium-account-server) | The optional Noctorium account, at [account.noctorium.xyz](https://account.noctorium.xyz): signing in with an email, Discord or Telegram, two-step verification, and what the account is linked to. |
+| [Noctorium-Listen-Together](https://github.com/Noctorium/Noctorium-Listen-Together) | The rooms and parties, at [listen.noctorium.xyz](https://listen.noctorium.xyz). |
 | [Noctorium-Service](https://github.com/Noctorium/Noctorium-Service) | Your listening statistics, and [the statistics site](https://stats.noctorium.xyz) that shows them. |
 | [noctorium-discord-rpc-server](https://github.com/Noctorium/noctorium-discord-rpc-server) | Your Discord status from a server, at discord.noctorium.xyz: "Listening to Noctorium" with no Discord app running. |
 | [noctorium-telegram-rpc-server](https://github.com/Noctorium/noctorium-telegram-rpc-server) | The song you play in your Telegram bio, from a server, at telegram.noctorium.xyz. |
 | [noctorium-tg-stats-tracker-server](https://github.com/Noctorium/noctorium-tg-stats-tracker-server) | Your statistics in Telegram: [@StatsNoctoriumBot](https://t.me/StatsNoctoriumBot) and its mini app, at [tgstats.noctorium.xyz](https://tgstats.noctorium.xyz). |
+| [noctorium-account-client-desktop-rust](https://github.com/Noctorium/noctorium-account-client-desktop-rust) | Noctorium Account for Windows, macOS and Linux, in Rust. |
+| [noctorium-account-client-mobile-dart](https://github.com/Noctorium/noctorium-account-client-mobile-dart) | Noctorium Account for Android, in Dart with Flutter. |
 | [Noctorium-Stats-Desktop](https://github.com/Noctorium/Noctorium-Stats-Desktop) | Noctorium Stats for Windows, macOS and Linux, in Rust: your statistics from the account, in a window of their own. |
 | [Noctorium-Stats-Mobile](https://github.com/Noctorium/Noctorium-Stats-Mobile) | Noctorium Stats for Android, in Dart with Flutter. |
 | [Noctorium-song-find-desktop-rust](https://github.com/Noctorium/Noctorium-song-find-desktop-rust) | Noctorium Song Find for Windows, macOS and Linux, in Rust: which song is playing, from the microphone or the computer's own sound. |
 | [Noctorium-song-find-mobile-dart](https://github.com/Noctorium/Noctorium-song-find-mobile-dart) | Noctorium Song Find for Android, in Dart with Flutter: from the microphone or what the phone is playing. |
-| [Noctorium-Website](https://github.com/Noctorium/Noctorium-Website) | [noctorium.xyz](https://noctorium.xyz), which always offers the latest release. |
+| [Noctorium-Website](https://github.com/Noctorium/Noctorium-Website) | [noctorium.xyz](https://noctorium.xyz), with the latest release and the [guides](https://noctorium.xyz/docs). |
 
 To build the desktop app you need JDK 21:
 
@@ -339,5 +351,5 @@ cd Noctorium-Desktop && ./gradlew run
 ---
 
 <sub>Noctorium was called Spiceity before 0.4. It is an independent third-party client, free software
-under the GPL-3.0, and not affiliated with Google, YouTube, SoundCloud, Bandcamp, Spotify, VK, Apple,
+under the GPL-3.0, and not affiliated with Google, YouTube, SoundCloud, Bandcamp, Spotify, Apple,
 Deezer, Tidal, Last.fm, Libre.fm, ListenBrainz or Discord.</sub>
