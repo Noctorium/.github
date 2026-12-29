@@ -157,7 +157,8 @@ the service itself, not kept in a copy here. Open that service tomorrow on any o
   ([how to install it](https://noctorium.xyz/docs/tv)). **Samsung TVs** from 2020 on have
   [an app too](https://noctorium.xyz/docs/samsung-tv), put there from a computer; nobody has tried it on a real one yet.
   **[Noctorium TV OS](https://noctorium.xyz/docs/tv-os)**, in beta, turns a PC or a Raspberry Pi 4 or 5 into a TV that
-  only plays Noctorium.
+  only plays Noctorium. Install it inside the PC, on a USB stick or on an SD card, sign in to your services with the
+  remote, and let your phone work the music. A firewall keeps everybody else out.
 - **Noctorium Lite, and Noctorium for iPhone and iPad.** **Noctorium Lite** is Noctorium for Android in under 200 KB,
   against the full app's twenty megabytes, for any phone from Android 5: Home, search on YouTube Music and
   SoundCloud, liked songs, playlists, a queue, autoplay, links and your Noctorium account, with nothing but what
